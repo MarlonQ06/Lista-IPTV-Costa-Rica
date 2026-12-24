@@ -1,0 +1,245 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Repretel_2_CDR.png/250px-Repretel_2_CDR.png", Repretel Canal 2
+https://ddycmnicl95kp.cloudfront.net/live/8z1ixxkvuft1/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Repretel_4_logo.png", Repretel Canal 4
+https://ddycmnicl95kp.cloudfront.net/live/1a04m9qnerwa/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Repretel_6_logo.png", Repretel Canal 6
+https://ddycmnicl95kp.cloudfront.net/live/w0wu3g4t42xb/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Repretel_11_logo.png/330px-Repretel_11_logo.png", Repretel Canal 11
+https://ddycmnicl95kp.cloudfront.net/live/ez84cni2g3hk/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://laesquina506.com/wp-content/uploads/2024/12/312062574_661786345316428_156723617755113258_n.png", Teletica Canal 7
+#EXTVLCOPT:http-referrer=https://www.teletica.com/
+https://cdn01.teletica.com/TeleticaLiveStream/Stream/playlist_dvr.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.telediario.cr/uploads/media/2019/11/03/multimedios1.jpg", Multimedios Costa Rica Canal 8
+https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/cL02p646/FUTV-Costa-Rica-2020-1068x712-(1).jpg", FUTV
+http://187.245.231.226:8000/play/a0ta/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/96ac886ffc2f4cd59f7740cfdebafed2c5ba88884da55fb7694f4ad179730955.png", Canal 1 CR
+https://vid.canal1cr.com:3424/multi_live/play_1080.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/02wnNnFy/3.jpg", ¡Opa!
+https://5f1af61612fb5.streamlock.net/genteopa/videogenteopa_720p/chunklist_w1120086406.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.ucr.ac.cr/medios/imagenes/medium/2021/607466deea50560713b52a749blogocanal15.jpg", Quince UCR
+https://wowza.ucr.ac.cr/quinceucr/_definst_/quinceucr.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://sicultura-live.s3.amazonaws.com/public/2022-11/313401143_527193602751613_1789836145711014030_n.png", Trivisión 36
+https://rtmp.info/trivision/trivision.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/02mJyhbc/3.jpg", Costa Rica Channel
+https://video0.rogohosting.com:19360/8006/8006.m3u8
+
+#EXTINF:-1 tvg-logo="https://gxtra-cr-extratv.cdn.mediatiquepress.com/wp-content/uploads/2024/11/Extra-TV-1280x800-1.png", Extra TV
+https://ddycmnicl95kp.cloudfront.net/live/82nbb8uzsywu/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JAuJ7Fr.png", TV Sur Pérez Zeledón
+https://k20.usastreams.com:8081/tvsur/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.tvn14.com/wp-content/uploads/2024/09/cropped-Logo-TVN-512x512-1.png", TVN Canal 14
+https://tvn14-21fa4.kxcdn.com/TVN/CH14.stream_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://limontvcr.com/images/976/20296579/limon-tv-WM2mRRwGRYvlrzlkdKkAhw.png", Limón TV
+https://5cf4a2c2512a2.streamlock.net/8164/8164/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/h7aRB46.jpg", TV Curré PZ
+https://s1.tvdatta.com:3963/live/tvcurrelive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RVCV27Nb/2.jpg", Colosal TV
+https://5eac7b031d945.streamlock.net/COLOSAL/COLOSAL/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/8zNsPc8Q/3.jpg", Coto Brus TV
+https://stream.lamegatv.com/hls/cotobrustelevision/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TYX8d0RZ/3.png", Garabito TV
+https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3wyeeti.jpg", Los Santos TV
+https://tiquiciatv.com/hls/lstv.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/jSxFMkM4/Captura-de-pantalla-2026-11-07-152119.png", TV Retro Palmares
+https://live20.bozztv.com/akamaissh101/ssh101/tvretropalm2020/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZKZy0V3D/Captura-de-pantalla-2026-12-24-133832.png", RetroCity Cinema
+https://183.giatvcdn.com/ssh101/ssh101/retrocitycinema/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/502FhLrw/unnamed.jpg", Nicoya TV
+https://59ef525c24caa.streamlock.net/nicoyatv/nicoyatv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/K87dQQ5.jpg", Extrema Kids
+https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sgT2R0ZG/unnamed.png", SOY Plancha TV
+https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wT9gmm08/Whats-App-Image-2026-12-01-at-4-29-26-PM.jpg", TicaVisión
+https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SR36whZX/Whats-App-Image-2026-12-01-at-4-36-14-PM.jpg", Radio Turrialba TV
+https://www.radioturrialba.com/hls/test.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/fyCZZJgm/Captura-de-pantalla-2026-11-05-202318.png", Sarapiquí TV
+https://tiquiciatv.com/hls/stv.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/GhxznJgL/unnamed-fotor-enhance-2026110520146.jpg", Norte Informativo TV
+https://videohd.live:19360/8076/8076.m3u8
+
+#EXTINF:-1 tvg-logo="https://unored.tv/wp-content/uploads/2018/03/Extrema-TV-portal-Unored.png", Extrema TV
+https://627bb251f23c7.streamlock.net:444/ExtremaTV/ExtremaTV/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/63VSjvyk/teleuno.png", TeleUno TV
+https://5eac7b031d945.streamlock.net/TVUNO/_definst_/TVUNO/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/500TJtWt/3.jpg", Mega TV
+https://stream.enlineatv.net/hls/megatvcr/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/C5yKnXN6/3.jpg", San José TV
+https://video20.klm99.com:3548/live/sanjosetvlive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/zGCK4XP1/3.jpg", Impact Channel
+https://5fe2654d6127d.streamlock.net/impactchannel/videoimpactchannel/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://sicultura-live.s3.amazonaws.com/public/2024-06/telered-hzotl-of.jpg", Telered
+https://k20.usastreams.com:8081/telered/video.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/mDWDtKVy/3.jpg", Telesistema
+https://k20.usastreams.com:8081/telesistema/video.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bvBSZtKC/3.jpg", San Vito TV
+https://stream.lamegatv.com/hls/sanvitotelevision/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/y8GxQqsP/3.jpg", Retro TV
+https://stream.enlineatv.net/hls/retrotv/1_2/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://grupourbanocr.com/images/X2.png", Urbano TV
+https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Y969T2NM/unnamed.jpg", TDtv
+https://cloudvideo.servers10.com:8081/8230/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/DZv0kkx9/unnamed-(1).jpg", Tele Brunca
+https://59ef525c24caa.streamlock.net/telebrunca/telebrunca/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/xdYp2tMG/unnamed.jpg", Tele+
+https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/QMxzjwDp/unnamed-(1).jpg", TeleSUR
+https://s1.tvdatta.com:3582/live/telesurlive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/C1VVcsXm/unnamed.jpg", Zurquí TV
+https://videoserver.tmcreativos.com:2020/hls/gesfnvpamn/gesfnvpamn.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/8zPd68CJ/unnamed-(1).jpg", 360 RFTV
+https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/kXVqXGQ8/unnamed.png", Antena Seis TV
+https://video1.azulstream.com:8081/antenaseistv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1589_TV_Nosara.png", TV Nosara
+https://nosaravdo.online:3707/stream/play.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/9Fzqk8ds/Captura-de-pantalla-2026-12-23-134959.png", Stay TV
+https://tv.staytv.cr/live/abc123.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ht24qcSW/Captura-de-pantalla-2026-12-23-135746.png", K-NGRE TV
+https://kngretv.com/tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/L6dGh7xW/3.jpg", Best Clásicos TV
+https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/1tD65fC3/3.jpg", CTV Limón
+https://stmv1.novacasthd.in/roger1341/roger1341/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/9QZjys86/3.jpg", Súper Canal
+https://183.giatvcdn.com/giatv/giatv-Supercanal/Supercanal/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/mk587c41/Accion-Prime-Emblema-de-Fuego-y-Acero.png", Action Prime
+https://stream.enlineatv.net/hls/actionprime/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/cHYY4X1f/3.jpg", Radio y TV TI
+https://rtmp.info/radioytvti/envivo/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/00/68/420068ca-a2d8-20ae-9808-522a2f7ff70a/App_Icon-marketing.lsr/1200x630bb.png", 88 Stereo TV
+https://s1.tvdatta.com:3972/live/88stereolive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2DjGecG.jpg", Telefides
+https://5eac7b031d945.streamlock.net/TELEFIDES/TELEFIDES/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/8e4e6f_a3c0c3994703438baf20db63ebe9aebe~mv2.jpg/v1/fill/w_980,h_574,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8e4e6f_a3c0c3994703438baf20db63ebe9aebe~mv2.jpg", VM Latino
+https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/6pjQ6sRx/unnamed.png", Voice Over Radio TV
+https://cloudvideo.servers10.com:8081/8198/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/4yH8hDNR/unnamed.jpg", Video Tour Channel
+https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/28mz2kvC/3.jpg", Vintage Music TV
+https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sXVk5Xbz/descarga.png", Oldies Hits español
+https://video03.logicahost.com.br/oldieshits_esp/oldieshits_esp/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sXVk5Xbz/descarga.png", Oldies Hits inglés
+https://video07.logicahost.com.br/oldieshits/oldieshits/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/zGF7VyVy/Captura-de-pantalla-2026-12-24-133227.png", Retro Hits Music Channel
+https://183.giatvcdn.com/ssh101/ssh101/retrohitsmusic/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VLBR7c23/3.jpg", Extrema Music
+https://627bb251f23c7.streamlock.net:444/MetaldelCielo/MetaldelCielo/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ybRjOK4.jpg", Gex TV
+https://lbgo.bozztv.com/ssh101/ssh101/gextvaccess/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://s3.amazonaws.com/cdn.radionewproject.com/radios-costa-rica/68c43ade7ecce9c23c698790b177d6a4.jpg", IQ Channel
+https://rtmp.info/iqtv/envivo/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xFCS7wM/GAMTVCR.png", GAM Tv
+https://v2.azulstream.com:8081/gamtv/gamtv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/63pz8VZY/3.jpg", TV Cachi
+https://183.giatvcdn.com/ssh101/ssh101/tvcachi/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gj5z6KB5/3.jpg", Cedros TV CR
+https://eu1.servers10.com:8081/cedrostv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/0yNgqSWQ/Captura-de-pantalla-2026-12-23-144538.png", La Potente Radio TV
+https://latamvdo.com:3626/hybrid/play.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/26Hq5hdm/3.jpg", Retro Music Visual Radio TV
+https://stream.enlineatv.net/hls/retromusic/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/e9b9b7_e84ae6f459ab4049a019320631d47449~mv2.png/v1/fit/w_2500,h_1330,al_c/e9b9b7_e84ae6f459ab4049a019320631d47449~mv2.png", 3 KMK TV
+https://183.giatvcdn.com/giatv/giatv-KMKTV/KMKTV/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8sob39W.jpg", 10 Costa Rica
+https://acceso.mediosdecostarica.com:3417/hybrid/play.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/3RH6YR38/3.jpg", Xpresso Joven Radio TV
+https://stmv1.novacasthd.in/xpressotv/xpressotv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://media.tv-porinternet.tv/logo_ejtv_57d172_c6a9c767b4.png", EJTV
+https://livecdnusa.enlace.plus/ejtv/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/20/1/enlace-tv-logo-png_seeklogo-202888.png", Enlace TV
+https://livecdnusa.enlace.plus/enlace/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9vsJYn4.jpg", Cristo Visión
+https://3a310f6ec721e6b362fcd22772b57f36a2fe6bb2.tabeelcr.com:8080/cristovision31/iptv.m3u8
+
+#EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/06/Esperanza-TV-en-vivo-Online.png", Esperanza TV
+https://stream.esperanzacostarica.org/live-abr/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SRmcNHjT/3.jpg", Luz Naciente TV
+https://streeming.protoscr.com:3858/live/streeminglive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Yq8b6sps/5e722c89-e88e-46b1-969f-c40540867b27.png", Conexión Positiva TV
+https://tvstream.conexionpositivaradio.com/memfs/69239c4d-4116-4f4f-b065-bf17e81b1411.m3u8
