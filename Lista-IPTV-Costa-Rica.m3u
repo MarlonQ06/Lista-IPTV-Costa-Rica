@@ -55,6 +55,12 @@ https://s1.tvdatta.com:3963/live/tvcurrelive.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RVCV27Nb/2.jpg", Colosal TV
 https://5eac7b031d945.streamlock.net/COLOSAL/COLOSAL/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/QdYrHcS6/Captura-de-pantalla-2026-12-26-142352.png", Radio Puerto TV
+https://tvservices.fullhd-streaming.com:3459/stream/play.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5yk21DH0/Captura-de-pantalla-2026-12-26-145955.png", Antena Porteña
+https://stmv1.novacasthd.in/antenatv/antenatv/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8zNsPc8Q/3.jpg", Coto Brus TV
 https://stream.lamegatv.com/hls/cotobrustelevision/index.m3u8
 
@@ -65,7 +71,7 @@ https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8
 https://tiquiciatv.com/hls/lstv.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/jSxFMkM4/Captura-de-pantalla-2026-11-07-152119.png", TV Retro Palmares
-https://live20.bozztv.com/akamaissh101/ssh101/tvretropalm2020/playlist.m3u8
+https://183.giatvcdn.com/ssh101/ssh101/tvretropalm2020/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ZKZy0V3D/Captura-de-pantalla-2026-12-24-133832.png", RetroCity Cinema
 https://183.giatvcdn.com/ssh101/ssh101/retrocitycinema/playlist.m3u8
@@ -157,6 +163,9 @@ https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1tD65fC3/3.jpg", CTV Limón
 https://stmv1.novacasthd.in/roger1341/roger1341/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VksP4Kdf/icon-512x512-1770661585.png", Caribe TV CR
+https://tv2.bitstreaming.net:3430/live/servilinklive.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/9QZjys86/3.jpg", Súper Canal
 https://183.giatvcdn.com/giatv/giatv-Supercanal/Supercanal/chunks.m3u8
 
@@ -168,6 +177,12 @@ https://rtmp.info/radioytvti/envivo/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/00/68/420068ca-a2d8-20ae-9808-522a2f7ff70a/App_Icon-marketing.lsr/1200x630bb.png", 88 Stereo TV
 https://s1.tvdatta.com:3972/live/88stereolive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/65npFbWX/cropped-full-color-sin-fondo-1-scaled-1.png", GTV Cinema
+https://5cf4a2c2512a2.streamlock.net/8172/8172/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/C5n4spVK/Whats-App-Image-2026-12-26-at-2-46-34-PM.jpg", Agrotendencia TV
+https://5fc584f3f19c9.streamlock.net/agrotendencia/videoagrotendencia_hls1/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2DjGecG.jpg", Telefides
 https://5eac7b031d945.streamlock.net/TELEFIDES/TELEFIDES/playlist.m3u8
