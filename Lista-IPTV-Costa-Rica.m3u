@@ -22,6 +22,27 @@ https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/cL02p646/FUTV-Costa-Rica-2020-1068x712-(1).jpg", FUTV
 http://187.245.231.226:8000/play/a0ta/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/cL02p646/FUTV-Costa-Rica-2020-1068x712-(1).jpg", FUTV opción 2
+http://186.33.57.100:8000/play/a179/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/cL02p646/FUTV-Costa-Rica-2020-1068x712-(1).jpg", FUTV Opción 3
+http://superxlatino.com:8880/Pamela20266/xZEyABHp77pL/571216
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/DzXm5K79/TD-Mas-Logo.png", TD+1
+http://superxlatino.com:8880/Pamela20266/xZEyABHp77pL/571223
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/DzXm5K79/TD-Mas-Logo.png", TD+1 Opción 2
+http://dnsvod.com:8080/GiovannaBeghelloBarros/ZATrrNXXAq/170339
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/xqD6JQTR/FOX.jpg", FOX
+http://186.33.57.100:8000/play/a2om/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/xqD6JQTR/FOX.jpg", FOX Opción 2
+http://superxlatino.com:8880/Pamela20266/xZEyABHp77pL/571225
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/DfMH3WLT/XPERTV-logo.png", Xpertv
+http://45.163.139.42:8000/play/a02x/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/96ac886ffc2f4cd59f7740cfdebafed2c5ba88884da55fb7694f4ad179730955.png", Canal 1 CR
 https://vid.canal1cr.com:3424/multi_live/play_1080.m3u8
 
@@ -184,6 +205,12 @@ https://5cf4a2c2512a2.streamlock.net/8172/8172/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/C5n4spVK/Whats-App-Image-2026-12-26-at-2-46-34-PM.jpg", Agrotendencia TV
 https://5fc584f3f19c9.streamlock.net/agrotendencia/videoagrotendencia_hls1/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/YCBBW4Xf/3.jpg", Canal 5 Noticias
+http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sgh4GxMY/CDB.png", Canal del Barrio CDB
+https://videopro.servidoresdestream.com/hls/canaldelbarriocr/main_stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2DjGecG.jpg", Telefides
 https://5eac7b031d945.streamlock.net/TELEFIDES/TELEFIDES/playlist.m3u8
 
@@ -258,3 +285,9 @@ https://streeming.protoscr.com:3858/live/streeminglive.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Yq8b6sps/5e722c89-e88e-46b1-969f-c40540867b27.png", Conexión Positiva TV
 https://tvstream.conexionpositivaradio.com/memfs/69239c4d-4116-4f4f-b065-bf17e81b1411.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/y8Dsm4KL/3.jpg", Proyecto JA
+https://edge1-us-losangeles.picarto.tv/stream/hls/golive%2bXSTUDIOCODE/1_0/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bN2mk3MS/Captura-de-pantalla-2026-12-29-134800.png", SMO TV Positive Channel
+https://3a310f6ec721e6b362fcd22772b57f36a2fe6bb2.tabeelcr.com:8080/smotv/live.m3u8
